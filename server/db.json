@@ -1,0 +1,32 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Hoàng tử bé",
+      "author": "Antoine de Saint – Exupéry",
+      "year": 2024,
+      "category": "Danh mục 1"
+    },
+    {
+      "id": 2,
+      "title": "Trăm năm cô đơn",
+      "author": "Gabriel García Márquez",
+      "year": 2000,
+      "category": "Danh mục 2"
+    },
+    {
+      "id": 3,
+      "title": " Vũ trụ",
+      "author": "Carl Sagan",
+      "year": 1890,
+      "category": "Danh mục 3"
+    },
+    {
+      "id": 4,
+      "title": "Vương Đô",
+      "author": "Đạt Thành",
+      "year": 2026,
+      "category": "Danh mục 1"
+    }
+  ]
+}
